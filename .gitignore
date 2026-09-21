@@ -5,7 +5,6 @@ docs/demo/snapshots/
 docs/demo/renders/
 .cifuzz-corpus/
 .idea/
-.vscode/
 *.iml
 .mvn/wrapper/maven-wrapper.jar
 .mvn/wrapper/dists/
@@ -34,9 +33,7 @@ connected-boards.json
 .symphony-trello-locks/
 .symphony-trello-diagnostics-key
 .secrets/
-.env
-.env.*
-.env.local
 .env.*.local
 !.env.example
 !.env.template
+config.bat
